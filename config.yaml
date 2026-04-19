@@ -1,0 +1,19 @@
+# Configuration settings for Molecular Diagnosis OS
+
+settings:
+  environment: production
+  version: 1.0.0
+  database:
+    host: localhost
+    port: 5432
+    user: dbuser
+    password: securepassword
+  features:
+    enable_feature_x: true
+    enable_feature_y: false
+  logging:
+    level: info
+    output: stdout
+  api:
+    endpoint: https://api.moleculardiagnosis.com/v1
+  timeout: 30
